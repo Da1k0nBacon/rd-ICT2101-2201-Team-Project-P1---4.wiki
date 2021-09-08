@@ -4,6 +4,7 @@ Webpage
 - dashboard to show the robot's sensor inputs
 - a board for user to choose direction inputs
 - a dashboard to show past robot data
+
 Robot
 - move left, right, up and down
 - able to connect to the webpage
