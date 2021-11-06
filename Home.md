@@ -16,3 +16,8 @@
 * [MVC architecture](https://drive.google.com/file/d/1rBLQWDuEFKgnlizv4B08ZBVr-1lkOIUu/view)
 * [Design patterns](https://lucid.app/lucidchart/0d93fc62-0ded-4e34-8f5a-b62eb5239a32/edit?invitationId=inv_43504dc4-64dd-4657-81fa-a59080c65f8e)
 * [System state diagram](https://lucid.app/lucidchart/9751a8a8-25e3-410e-9e02-a37743171b18/edit?invitationId=inv_7a63d896-f872-499a-aaaa-d86190b2a580)
+
+***
+
+* Team management: (https://github.com/Da1k0nBacon/rd-ICT2101-2201-Team-Project-P1---4/wiki/Approach#team-management)
+* Requirements and features: (https://github.com/Da1k0nBacon/rd-ICT2101-2201-Team-Project-P1---4/wiki/Features)
