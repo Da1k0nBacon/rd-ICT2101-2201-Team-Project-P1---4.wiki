@@ -19,5 +19,7 @@
 
 ***
 
-* Team management: (https://github.com/Da1k0nBacon/rd-ICT2101-2201-Team-Project-P1---4/wiki/Approach#team-management)
-* Requirements and features: (https://github.com/Da1k0nBacon/rd-ICT2101-2201-Team-Project-P1---4/wiki/Features)
+* Team management: <br/>
+(https://github.com/Da1k0nBacon/rd-ICT2101-2201-Team-Project-P1---4/wiki/Approach#team-management)
+* Requirements and features: <br/>
+(https://github.com/Da1k0nBacon/rd-ICT2101-2201-Team-Project-P1---4/wiki/Features)
