@@ -3,3 +3,6 @@
 
 > Students must click on different car movement commands on the web portal to move the robot car successfully. Commands will then be stored on the server and sent over the internet to the car through an ESP8266 Wi-Fi serial transmitter. From the external point of view, the car's built-in sensors will detect and change according to the commands indicated by the students. The sensors will then drive the robot car to exhibit various behaviours. These behaviours will reflect on the web portal through transferring data using Wi-Fi and server. </p>
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73220938/140599125-addbd92f-0603-4312-94f7-5709214a5f5e.JPG" width="800" height="400">
+</p>
