@@ -6,3 +6,13 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/73220938/140599125-addbd92f-0603-4312-94f7-5709214a5f5e.JPG" width="800" height="400">
 </p>
+
+# Resources
+* Full SRS documentation: [ICT2x01_Milestone2__LabGroup(1)-(Team4)_AY2122.pdf](https://github.com/Da1k0nBacon/rd-ICT2101-2201-Team-Project-P1---4/files/7489955/ICT2x01_Milestone2__LabGroup.1.-.Team4._AY2122.pdf)
+* [Use case diagram](https://drive.google.com/file/d/1tfqH3LXaXk6Qj09HHNr_1zjG-FicXA7h/view)
+* [Class diagram](https://drive.google.com/file/d/1esF_nnxmUGG0-TQu4nWz5_lIqzUznUKt/view)
+* [Component diagram](https://drive.google.com/file/d/1wSTowK04CvnKKyJcb9XpLAy44h6rEniL/view)
+* [Sequence diagram](https://drive.google.com/file/d/1Pkm8cAPw8l86-TyVPqo4Mye2_aLAzmz7/view)
+* [MVC architecture](https://drive.google.com/file/d/1rBLQWDuEFKgnlizv4B08ZBVr-1lkOIUu/view)
+* [Design patterns](https://lucid.app/lucidchart/0d93fc62-0ded-4e34-8f5a-b62eb5239a32/edit?invitationId=inv_43504dc4-64dd-4657-81fa-a59080c65f8e)
+* [System state diagram](https://lucid.app/lucidchart/9751a8a8-25e3-410e-9e02-a37743171b18/edit?invitationId=inv_7a63d896-f872-499a-aaaa-d86190b2a580)
